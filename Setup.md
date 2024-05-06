@@ -1,4 +1,4 @@
-# Downloading the Godot-Engine
+# Installing Godot
 
 First, go to the Godot-Engine homepage: https://godotengine.org/.
 
