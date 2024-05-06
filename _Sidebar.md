@@ -1,4 +1,4 @@
 - [Home](https://github.com/ProMedi24-1/HordeSurvivalGame/wiki)
 - [Setup]()
-    - [Installing Godot]()
+    - [Installing Godot](https://github.com/ProMedi24-1/HordeSurvivalGame/wiki/Installing-Godot)
     - [Importing the Project]()
