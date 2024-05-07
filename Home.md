@@ -1,6 +1,6 @@
 Welcome to the HordeSurvivalGame wiki!
 
 - [Home](https://github.com/ProMedi24-1/HordeSurvivalGame/wiki)
-- [Setup]()
-    - [Installing Godot](https://github.com/ProMedi24-1/HordeSurvivalGame/wiki/Installing-Godot)
+- [Setup](https://github.com/ProMedi24-1/HordeSurvivalGame/wiki/Setup)
+    - [Installing Godot](https://github.com/ProMedi24-1/HordeSurvivalGame/wiki/#installing-godot)
     - [Importing the Project]()
